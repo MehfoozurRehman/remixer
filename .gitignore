@@ -3,5 +3,5 @@ dist
 index.min.js
 .gitignore
 
+.env*
 !.env.example
-config.bat
